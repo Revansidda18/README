@@ -19,7 +19,7 @@
   Used ResNet50 + Cosine Similarity for classification with LOOCV evaluation.
   
 - 🔹 Daily Expense Tracker (Mini Project)  
-  A simple web app built with PHP & MySQL for managing daily expenses.  
+  A web application built with PHP & MySQL for managing daily expenses.  
 
 ---
 
